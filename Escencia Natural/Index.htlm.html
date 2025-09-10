@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escencia Natural</title>
+  <style>
+    body {
+      font-family: 'Comic Neue', cursive;
+      margin: 0;
+      background-color: #fdfcfb;
+      color: #444;
+    }
+    header {
+      background-color: #a8d5ba;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 5px solid #f9c5d5;
+    }
+    header img {
+      max-width: 120px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #444;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    h1, h2, h3 {
+      font-family: 'Comic Neue', cursive;
+      color: #444;
+    }
+    /* Productos */
+    .productos {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .producto {
+      background: #fff;
+      border: 4px solid #f9c5d5;
+      border-radius: 20px;
+      width: 250px;
+      padding: 20px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .producto:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .producto h3 {
+      margin: 10px 0;
+      color: #555;
+    }
+    .producto-contenido {
+      display: none;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #666;
+    }
+    .producto-contenido video, .producto-contenido img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+    .decoracion {
+      font-size: 20px;
+      color: #f9c5d5;
+      margin: 10px 0;
+    }
+    /* Sobre nosotros */
+    .sobre-nosotros img {
+      max-width: 250px;
+      border-radius: 20px;
+      border: 4px solid #a8d5ba;
+      margin-top: 20px;
+    }
+    /* Nuestra Esencia */
+    .esencia {
+      background-color: #e9f7ef;
+      border-top: 5px solid #a8d5ba;
+      border-bottom: 5px solid #f9c5d5;
+      padding: 40px 20px;
+    }
+    .esencia h3 {
+      margin-top: 20px;
+      color: #555;
+    }
+    .esencia p {
+      max-width: 700px;
+      margin: 10px auto;
+      line-height: 1.6;
+    }
+    /* Contacto */
+    .contacto a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      background-color: #f9c5d5;
+      color: #444;
+      transition: background 0.3s;
+    }
+    .contacto a:hover {
+      background-color: #f4a9c4;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="c:\Users\CARLOS DAGUA\Downloads\logoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.jpg" alt="Logo Escencia Natural">
+    <h1>🌿 Escencia Natural 🌸</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Sobre Nosotros</a>
+      <a href="#esencia">Nuestra Esencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Bienvenidos a Escencia Natural</h2>
+    <p>🌿 Descubre la esencia de lo natural
+
+En Esencia Natural transformamos lo mejor del pepino en experiencias únicas. Te ofrecemos nuestros irresistibles Pepinos Locos, una explosión de sabor que combina lo fresco con lo divertido, y también nuestras cremas y mascarillas de pepino, pensadas para cuidar tu piel de forma saludable y natural.
+
+Queremos que disfrutes lo que la naturaleza nos regala: productos frescos, innovadores y con la calidad que mereces. Porque lo natural no tiene que ser aburrido, sino todo un estilo de vida..</p>
+  </section>
+
+  <section id="productos">
+    <h2>✨ Nuestros Productos ✨</h2>
+    <div class="productos">
+      <div class="producto" onclick="mostrarContenido(this)">
+        <div class="decoracion">🍃</div>
+        <h3>Pepinos Locos</h3>
+        <div class="producto-contenido">
+          <p>Un snack picoso, sabroso a base de Pepino.</p>
+          <p><strong>Precio:</strong> $3.000</p>
+          <img src="c:\Users\CARLOS DAGUA\Downloads\Pepinos.jpg" alt="Pepinos Locos">
+          <video controls>
+            <source src="c:\Users\CARLOS DAGUA\Downloads\WhatsApp Video 2025-09-09 at 11.11.02 PM.mp4" type="video/mp4">
+          </video>
+          <video controls>
+            <source src="c:\Users\CARLOS DAGUA\Downloads\WhatsApp Video 2025-09-09 at 11.16.40 PM.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="producto" onclick="mostrarContenido(this)">
+        <div class="decoracion">🌸</div>
+        <h3>Crema Natural</h3>
+        <div class="producto-contenido">
+          <p>Crema elaborada a base de ingredientes naturales para tu piel.</p>
+          <p><strong>Precio:</strong> $5.000</p>
+          <img src="crema.jpg" alt="Crema Natural">
+          <video controls>
+            <source src="c:\Users\CARLOS DAGUA\Downloads\WhatsApp Video 2025-09-09 at 11.16.41 PM (1).mp4" type="video/mp4">
+          </video>
+          <video controls>
+            <source src="c:\Users\CARLOS DAGUA\Downloads\WhatsApp Video 2025-09-09 at 11.16.41 PM.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos Angélica, Erika, Duván, Karen y Daniela, cinco jóvenes emprendedores unidos por un mismo propósito: llevar a las personas lo mejor de la naturaleza de una manera innovadora y diferente.
+
+En Esencia Natural creemos que los grandes cambios empiezan con pequeñas ideas, y por eso transformamos el pepino en algo más que un simple alimento: lo convertimos en experiencias que generan sabor, frescura y bienestar.
+
+Nosotros queremos que nuestros productos no solo se disfruten, sino que también transmitan alegría, salud y el valor de lo natural. 🌿💖.</p>
+    <img src="c:\Users\CARLOS DAGUA\Downloads\WhatsApp Image 2025-09-09 at 9.11.13 PM.jpeg" alt="Nuestro equipo">
+  </section>
+
+  <section id="esencia" class="esencia">
+    <h2>Nuestra Esencia</h2>
+    <h3>🌟 Misión</h3>
+    <p>Ofrecer productos naturales, frescos y saludables que promuevan el bienestar y la alegría en cada cliente.</p>
+    <h3>🌱 Visión</h3>
+    <p>Ser reconocidos como un emprendimiento líder en productos naturales dentro de nuestra comunidad, inspirando un estilo de vida sano y sostenible.</p>
+    <h3>💚 Valores</h3>
+    <p>Compromiso con la calidad, respeto por la naturaleza, trabajo en equipo y pasión por lo que hacemos.</p>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <a href="https://www.instagram.com/esencianatural1o2?igsh=NnAwb3VreTl0NTBi" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@esencianatural1o2?_t=ZS-8zbQKkV94fX&_r=1" target="_blank">TikTok</a>
+  </section>
+
+  <script>
+    function mostrarContenido(elemento) {
+      let contenido = elemento.querySelector('.producto-contenido');
+      let abierto = contenido.style.display === 'block';
+      document.querySelectorAll('.producto-contenido').forEach(c => c.style.display = 'none');
+      contenido.style.display = abierto ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
